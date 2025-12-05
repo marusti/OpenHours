@@ -1,0 +1,4 @@
+2024-09-20 v1.1
+- Jquery Abängigkeit entfernt
+- Pause kann eingefügt werden
+- CSS angepasst

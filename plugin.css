@@ -1,0 +1,5 @@
+.today {color: #73a7cf; font-weight: 600}
+.openinghours {max-width: fit-content}
+.openinghours div {display: flex;align-items: center; border-bottom:1px solid #eee;padding: 2px 5px}
+.openinghours div:last-of-type {border-bottom: none}
+.openinghours div span {width: 110px}

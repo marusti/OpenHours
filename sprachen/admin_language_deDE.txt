@@ -1,0 +1,16 @@
+config_show_all_text     = Sollen Tage, welche nicht mit "Anzeigen" markiert sind, als "geschlossen" angezeigt werden?
+config_weekday     = Wochentag
+config_open_text    = Öffnung
+config_close_text    = Schließung
+config_pauseStart_text    = Pause Start
+config_pauseEnd_text    = Pause Ende
+config_titel_show   = Anzeigen
+config_input_monday  = Montag
+config_input_tuesday  = Dienstag
+config_input_wednesday  = Mittwoch
+config_input_thursday  = Donnerstag
+config_input_friday  = Freitag
+config_input_saturday  = Samstag
+config_input_sunday  = Sonntag
+description     = Fügt Öffnungszeiten an einer belieben Stelle in einem Artikel oder an einer beliebigen Stelle im Template ein.
+placeholder     = Fügt Öffnungszeiten ein

@@ -1,0 +1,16 @@
+config_show_all_text     = Should days that are not marked with "Display" be shown as "closed"?
+config_weekday     = Weekday
+config_open_text    = Opening
+config_close_text    = Closing
+config_pauseStart_text    = Break Start
+config_pauseEnd_text    = Break End
+config_titel_show   = Display
+config_input_monday  = Monday
+config_input_tuesday  = Tuesday
+config_input_wednesday  = Wednesday
+config_input_thursday  = Thursday
+config_input_friday  = Friday
+config_input_saturday  = Saturday
+config_input_sunday  = Sunday
+description     = Displays opening times at any point in an article or anywhere in the template.
+placeholder     = Displays opening times
